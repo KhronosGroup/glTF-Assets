@@ -122,7 +122,7 @@
     "authors": [
       "Ed Mackey"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "AnimatedCube": {
     "name": "AnimatedCube",
@@ -291,7 +291,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "AnisotropyBarnLamp": {
     "name": "AnisotropyBarnLamp",
@@ -891,7 +891,7 @@
     "authors": [
       "Ed Mackey"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Boxwithinterleavedpositionandnormalattributes": {
     "name": "Boxwithinterleavedpositionandnormalattributes",
@@ -995,7 +995,7 @@
     "authors": [
       "Marco Hutter (https://github.com/javagl/)"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CarConcept": {
     "name": "CarConcept",
@@ -1049,7 +1049,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CarbonFibreBall": {
     "name": "CarbonFibreBall",
@@ -1087,7 +1087,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CesiumMan": {
     "name": "CesiumMan",
@@ -1205,7 +1205,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "ChronographWatch": {
     "name": "ChronographWatch",
@@ -1252,7 +1252,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "ClearCoatCarPaint": {
     "name": "ClearCoatCarPaint",
@@ -1332,7 +1332,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CommercialRefrigerator": {
     "name": "CommercialRefrigerator",
@@ -1380,7 +1380,7 @@
       "Eric Chadwick",
       "Sean Thomas"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareAlphaCoverage": {
     "name": "CompareAlphaCoverage",
@@ -1415,7 +1415,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareAmbientOcclusion": {
     "name": "CompareAmbientOcclusion",
@@ -1456,7 +1456,7 @@
       "Polyhaven",
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareAnisotropy": {
     "name": "CompareAnisotropy",
@@ -1497,7 +1497,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareBaseColor": {
     "name": "CompareBaseColor",
@@ -1535,7 +1535,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareClearcoat": {
     "name": "CompareClearcoat",
@@ -1576,7 +1576,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareDispersion": {
     "name": "CompareDispersion",
@@ -1621,7 +1621,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareEmissiveStrength": {
     "name": "CompareEmissiveStrength",
@@ -1660,7 +1660,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareIOR": {
     "name": "CompareIOR",
@@ -1703,7 +1703,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareIridescence": {
     "name": "CompareIridescence",
@@ -1742,7 +1742,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareMetallic": {
     "name": "CompareMetallic",
@@ -1777,7 +1777,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareNormal": {
     "name": "CompareNormal",
@@ -1812,7 +1812,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareRoughness": {
     "name": "CompareRoughness",
@@ -1847,7 +1847,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareSheen": {
     "name": "CompareSheen",
@@ -1886,7 +1886,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareSpecular": {
     "name": "CompareSpecular",
@@ -1925,7 +1925,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareTransmission": {
     "name": "CompareTransmission",
@@ -1964,7 +1964,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "CompareVolume": {
     "name": "CompareVolume",
@@ -2005,7 +2005,7 @@
     "authors": [
       "Eric Chadwick and DGG"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Corset": {
     "name": "Corset",
@@ -2115,7 +2115,7 @@
     "authors": [
       "Aaron Franke"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "DamagedHelmet": {
     "name": "DamagedHelmet",
@@ -2206,7 +2206,7 @@
       "Eric Chadwick",
       "Rico Cilliers"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "DiffuseTransmissionTeacup": {
     "name": "DiffuseTransmissionTeacup",
@@ -2245,7 +2245,7 @@
     "authors": [
       "Polyhaven.com, and Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "DiffuseTransmissionTest": {
     "name": "DiffuseTransmissionTest",
@@ -2287,7 +2287,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "DirectionalLight": {
     "name": "DirectionalLight",
@@ -2325,7 +2325,7 @@
     "authors": [
       "Rickard Sahlin"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "DispersionTest": {
     "name": "DispersionTest",
@@ -2370,7 +2370,7 @@
     "authors": [
       "Ed Mackey"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "DragonAttenuation": {
     "name": "DragonAttenuation",
@@ -2458,7 +2458,7 @@
     "authors": [
       "Adobe"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Duck": {
     "name": "Duck",
@@ -2730,7 +2730,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "GlassHurricaneCandleHolder": {
     "name": "GlassHurricaneCandleHolder",
@@ -2861,7 +2861,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "InterpolationTest": {
     "name": "InterpolationTest",
@@ -2941,7 +2941,7 @@
       "Abby Crawford",
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "IridescenceDielectricSpheres": {
     "name": "IridescenceDielectricSpheres",
@@ -3330,7 +3330,7 @@
     "authors": [
       "Aaron Franke"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "MandarinOrange": {
     "name": "MandarinOrange",
@@ -3373,7 +3373,7 @@
       "zamdreamer",
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "MaterialsVariantsShoe": {
     "name": "MaterialsVariantsShoe",
@@ -3446,7 +3446,7 @@
     "authors": [
       "Marco Hutter (https://github.com/javagl/)"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "MeshoptCubeTest": {
     "name": "MeshoptCubeTest",
@@ -3487,7 +3487,7 @@
     "authors": [
       "Arseny Kapoulkine"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Metal-RoughSpheres(textureless)": {
     "name": "Metal-RoughSpheres(textureless)",
@@ -3764,7 +3764,7 @@
     "authors": [
       "Public"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "NegativeScaleTest": {
     "name": "NegativeScaleTest",
@@ -3837,7 +3837,7 @@
     "authors": [
       "Jon Aspeheim"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "NodeVisibilityTest": {
     "name": "NodeVisibilityTest",
@@ -3875,7 +3875,7 @@
     "authors": [
       "Marco Hutter (https://github.com/javagl/)"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Normal-TangentMirrorTest": {
     "name": "Normal-TangentMirrorTest",
@@ -4020,7 +4020,7 @@
     "authors": [
       "Inter IKEA Systems B.V."
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "PointLightIntensityTest": {
     "name": "PointLightIntensityTest",
@@ -4061,7 +4061,7 @@
     "authors": [
       "Ed Mackey"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "PotOfCoals": {
     "name": "PotOfCoals",
@@ -4100,7 +4100,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "PotofCoalsAnimationPointer": {
     "name": "PotofCoalsAnimationPointer",
@@ -4150,7 +4150,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "PrimitiveModeNormalsTest": {
     "name": "PrimitiveModeNormalsTest",
@@ -4183,7 +4183,7 @@
     "authors": [
       "Unknown"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "RecursiveSkeletons": {
     "name": "RecursiveSkeletons",
@@ -4343,7 +4343,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "ScatterPlant": {
     "name": "ScatterPlant",
@@ -4395,7 +4395,7 @@
       "Eric Chadwick",
       "Rico Cilliers"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "ScatterTest": {
     "name": "ScatterTest",
@@ -4438,7 +4438,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "SciFiHelmet": {
     "name": "SciFiHelmet",
@@ -4597,7 +4597,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "SheenWoodLeatherSofa": {
     "name": "SheenWoodLeatherSofa",
@@ -4648,7 +4648,7 @@
       "Eric Chadwick",
       "Fran Calvente"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "SimpleInstancing": {
     "name": "SimpleInstancing",
@@ -4687,7 +4687,7 @@
     "authors": [
       "Marco Hutter (https://github.com/javagl/)"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "SimpleMaterial": {
     "name": "SimpleMaterial",
@@ -4721,7 +4721,7 @@
     "authors": [
       "Marco Hutter (https://github.com/javagl/)"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "SimpleMeshes": {
     "name": "SimpleMeshes",
@@ -4894,7 +4894,7 @@
     "authors": [
       "Marco Hutter (https://github.com/javagl/)"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Skull": {
     "name": "Skull",
@@ -4942,7 +4942,7 @@
     "authors": [
       "Vladimir Petkovic"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "SpecGlossVsMetalRough": {
     "name": "SpecGlossVsMetalRough",
@@ -5022,7 +5022,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "SpecularTest": {
     "name": "SpecularTest",
@@ -5135,7 +5135,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "SunglassesKhronos": {
     "name": "SunglassesKhronos",
@@ -5182,7 +5182,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Suzanne": {
     "name": "Suzanne",
@@ -5538,7 +5538,7 @@
       "hinndia",
       "Rob Tuytel"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "TransmissionOrderTest": {
     "name": "TransmissionOrderTest",
@@ -5585,7 +5585,7 @@
       "Ed Mackey",
       "Adobe"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "TransmissionRoughnessTest": {
     "name": "TransmissionRoughnessTest",
@@ -5711,7 +5711,7 @@
     "authors": [
       "Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Triangle": {
     "name": "Triangle",
@@ -5852,7 +5852,7 @@
     "authors": [
       "Geometry and textures: Chris Rydalch; original specification and validation: André Mazzone; original scene, inspiration and consultation: Thomas Anagnostou; glTF conversion: Eric Chadwick"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "Unicode%E2%9D%A4%E2%99%BBTest": {
     "name": "Unicode❤♻Test",
@@ -5887,7 +5887,7 @@
     "authors": [
       "Viktor Kovács"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "UnlitTest": {
     "name": "UnlitTest",
@@ -5994,7 +5994,7 @@
     "authors": [
       "3DRT"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "WaterBottle": {
     "name": "WaterBottle",
@@ -6030,7 +6030,7 @@
     "authors": [
       "Microsoft"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   },
   "XmpMetadataRoundedCube": {
     "name": "XmpMetadataRoundedCube",
@@ -6069,6 +6069,6 @@
     "authors": [
       "Adam Morris"
     ],
-    "isOnRenderFidelity": false
+    "isOnRenderFidelity": true
   }
 }
