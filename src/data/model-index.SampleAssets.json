@@ -4345,6 +4345,96 @@
     ],
     "isOnRenderFidelity": true
   },
+  "ScatterAnisotropy": {
+    "name": "ScatterAnisotropy",
+    "folder": "ScatterAnisotropy",
+    "label": "Scatter Anisotropy",
+    "description": "Volume Scattering Anisotropy",
+    "tags": [
+      "Showcase",
+      "Extension",
+      "XMP JSON LD",
+      "Transmission",
+      "Volume",
+      "Scatter"
+    ],
+    "variants": {
+      "glTF": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterAnisotropy/glTF/ScatterAnisotropy.gltf",
+      "glTF-Binary": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterAnisotropy/glTF-Binary/ScatterAnisotropy.glb"
+    },
+    "extensionsUsed": [
+      "KHR_xmp_json_ld",
+      "KHR_materials_transmission",
+      "KHR_materials_volume",
+      "KHR_materials_scatter"
+    ],
+    "downloadModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterAnisotropy/glTF-Binary/ScatterAnisotropy.glb",
+    "gltfModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterAnisotropy/glTF/ScatterAnisotropy.gltf",
+    "image": "/images/ScatterAnisotropy.webp",
+    "thumbnail": "/images/ScatterAnisotropy.webp",
+    "camera": {
+      "yaw": 0,
+      "pitch": 0,
+      "distance": 0
+    },
+    "keywords": "",
+    "license": [
+      {
+        "license": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "icon": "https://licensebuttons.net/l/by/4.0/88x31.png"
+      }
+    ],
+    "authors": [
+      "Geometry and textures: Chris Rydalch; original specification and validation: André Mazzone; original scene, inspiration and consultation: Thomas Anagnostou; glTF conversion: Eric Chadwick"
+    ],
+    "isOnRenderFidelity": false
+  },
+  "ScatterColorandDensity": {
+    "name": "ScatterColorandDensity",
+    "folder": "ScatterColorAndDensity",
+    "label": "Scatter Color and Density",
+    "description": "Volume Scattering Color and Density",
+    "tags": [
+      "Showcase",
+      "Extension",
+      "XMP JSON LD",
+      "Transmission",
+      "Volume",
+      "Scatter"
+    ],
+    "variants": {
+      "glTF": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterColorAndDensity/glTF/ScatterColorAndDensity.gltf",
+      "glTF-Binary": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterColorAndDensity/glTF-Binary/ScatterColorAndDensity.glb"
+    },
+    "extensionsUsed": [
+      "KHR_xmp_json_ld",
+      "KHR_materials_transmission",
+      "KHR_materials_volume",
+      "KHR_materials_scatter"
+    ],
+    "downloadModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterColorAndDensity/glTF-Binary/ScatterColorAndDensity.glb",
+    "gltfModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterColorAndDensity/glTF/ScatterColorAndDensity.gltf",
+    "image": "/images/ScatterColorandDensity.webp",
+    "thumbnail": "/images/ScatterColorandDensity.webp",
+    "camera": {
+      "yaw": 0,
+      "pitch": 0,
+      "distance": 0
+    },
+    "keywords": "",
+    "license": [
+      {
+        "license": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "icon": "https://licensebuttons.net/l/by/4.0/88x31.png"
+      }
+    ],
+    "authors": [
+      "Geometry and textures: Chris Rydalch; original specification and validation: André Mazzone; original scene, inspiration and consultation: Thomas Anagnostou; glTF conversion: Eric Chadwick"
+    ],
+    "isOnRenderFidelity": false
+  },
   "ScatterPlant": {
     "name": "ScatterPlant",
     "folder": "ScatterPlant",
@@ -4396,6 +4486,96 @@
       "Rico Cilliers"
     ],
     "isOnRenderFidelity": true
+  },
+  "ScatterStrength": {
+    "name": "ScatterStrength",
+    "folder": "ScatterStrength",
+    "label": "Scatter Strength",
+    "description": "Volumetric Scattering Strength",
+    "tags": [
+      "Showcase",
+      "Extension",
+      "XMP JSON LD",
+      "Transmission",
+      "Scatter",
+      "Volume"
+    ],
+    "variants": {
+      "glTF": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterStrength/glTF/ScatterStrength.gltf",
+      "glTF-Binary": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterStrength/glTF-Binary/ScatterStrength.glb"
+    },
+    "extensionsUsed": [
+      "KHR_xmp_json_ld",
+      "KHR_materials_transmission",
+      "KHR_materials_scatter",
+      "KHR_materials_volume"
+    ],
+    "downloadModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterStrength/glTF-Binary/ScatterStrength.glb",
+    "gltfModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterStrength/glTF/ScatterStrength.gltf",
+    "image": "/images/ScatterStrength.webp",
+    "thumbnail": "/images/ScatterStrength.webp",
+    "camera": {
+      "yaw": 0,
+      "pitch": 0,
+      "distance": 0
+    },
+    "keywords": "",
+    "license": [
+      {
+        "license": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "icon": "https://licensebuttons.net/l/by/4.0/88x31.png"
+      }
+    ],
+    "authors": [
+      "Geometry and textures: Chris Rydalch; original specification and validation: André Mazzone; original scene, inspiration and consultation: Thomas Anagnostou; glTF conversion: Eric Chadwick"
+    ],
+    "isOnRenderFidelity": false
+  },
+  "ScatterStrengthThin-Walled": {
+    "name": "ScatterStrengthThin-Walled",
+    "folder": "ScatterStrengthThin-Walled",
+    "label": "Scatter Strength Thin-Walled",
+    "description": "Thin-Walled Scattering Strength",
+    "tags": [
+      "Showcase",
+      "Extension",
+      "XMP JSON LD",
+      "Texture Transform",
+      "Transmission",
+      "Scatter"
+    ],
+    "variants": {
+      "glTF": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterStrengthThin-Walled/glTF/ScatterStrengthThin-Walled.gltf",
+      "glTF-Binary": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterStrengthThin-Walled/glTF-Binary/ScatterStrengthThin-Walled.glb"
+    },
+    "extensionsUsed": [
+      "KHR_xmp_json_ld",
+      "KHR_texture_transform",
+      "KHR_materials_transmission",
+      "KHR_materials_scatter"
+    ],
+    "downloadModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterStrengthThin-Walled/glTF-Binary/ScatterStrengthThin-Walled.glb",
+    "gltfModel": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/Models/ScatterStrengthThin-Walled/glTF/ScatterStrengthThin-Walled.gltf",
+    "image": "/images/ScatterStrengthThin-Walled.webp",
+    "thumbnail": "/images/ScatterStrengthThin-Walled.webp",
+    "camera": {
+      "yaw": 0,
+      "pitch": 0,
+      "distance": 0
+    },
+    "keywords": "",
+    "license": [
+      {
+        "license": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "icon": "https://licensebuttons.net/l/by/4.0/88x31.png"
+      }
+    ],
+    "authors": [
+      "Geometry and textures: Chris Rydalch; original specification and validation: André Mazzone; original scene, inspiration and consultation: Thomas Anagnostou; glTF conversion: Eric Chadwick"
+    ],
+    "isOnRenderFidelity": false
   },
   "ScatterTest": {
     "name": "ScatterTest",
